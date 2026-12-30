@@ -71,6 +71,53 @@ Handwriting recognition accuracy and complete end-to-end integration are still b
 
 ## System Architecture
 
+FinSolve AI follows a modular architecture that combines machine learning, rule-based processing, OCR and financial calculation modules.
+
+```mermaid
+flowchart TD
+    A["FinSolve AI"] --> B["Input Layer"]
+
+    B --> C["Text Input"]
+    B --> D["Image Input"]
+    B --> E["PDF Input - Planned"]
+
+    C --> F["Question Processing"]
+    D --> G["Image Preprocessing"]
+    G --> H["OCR Recognition"]
+
+    H --> F
+    E -. "Future integration" .-> G
+
+    F --> I["Problem Identification"]
+
+    I --> J["Rule-Based Classification"]
+    I --> K["MLP Classifier Fallback"]
+
+    J --> L["Numerical Extraction"]
+    K --> L
+
+    L --> M["Financial Solver"]
+
+    M --> N["Simple Interest"]
+    M --> O["Compound Interest"]
+    M --> P["Loan EMI"]
+    M --> Q["Percentage and Discount"]
+
+    N --> R["Calculated Result"]
+    O --> R
+    P --> R
+    Q --> R
+```
+
+### Architecture Explanation
+
+1. **Input Layer:** Accepts financial questions as text or images. PDF support is planned.
+2. **Image Processing:** Preprocesses images and extracts text through OCR.
+3. **Problem Identification:** Identifies the financial problem category using rule-based classification, with MLP fallback.
+4. **Numerical Extraction:** Extracts principal, rate, time and other required values.
+5. **Financial Solver:** Routes the question to the appropriate calculation module.
+6. **Result Generation:** Produces the calculated financial answer.
+
 The current system follows a modular architecture:
 
 ```text
@@ -412,5 +459,27 @@ Detailed project documentation is available in the `documentation/` directory, c
 - Current system limitations and development status
 
 ---
+## Visual Demonstrations
 
+### Printed Financial Question
+
+The project includes a printed financial question sample used for testing the Tesseract OCR pipeline.
+
+![Printed financial question](ai-model/sample_images/printed_question_01.png)
+
+### Handwritten Financial Question
+
+A handwritten financial question is used to experiment with the TrOCR handwriting recognition model.
+
+![Handwritten financial question](ai-model/sample_images/handwritten_question_01.png)
+
+### Handwriting Line Segmentation
+
+The line segmentation module detects and separates handwritten text into individual line images before OCR recognition.
+
+![Handwriting segmentation preview](ai-model/sample_images/segmentation_preview.png)
+
+*These images demonstrate the current OCR and image-processing experiments. They do not imply that the complete handwritten image-to-answer pipeline is finished.*
+
+---
 Project: [FinSolve-AI](https://github.com/aloksahhh/FinSolve-AI)
