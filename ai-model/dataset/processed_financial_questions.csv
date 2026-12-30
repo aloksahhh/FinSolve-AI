@@ -1,0 +1,361 @@
+question,category,cleaned_question
+Calculate simple interest on 50000 at 10 percent for 2 years,simple_interest,calculate simple interest on 50000 at 10 percent for 2 years
+Find the simple interest for a principal of 100000 at 8 percent for 3 years,simple_interest,find the simple interest for a principal of 100000 at 8 percent for 3 years
+How much interest will I earn on 25000 at 5 percent for 4 years using simple interest,simple_interest,how much interest will i earn on 25000 at 5 percent for 4 years using simple interest
+Calculate interest on a loan of 500000 at 12 percent simple annual interest for 2 years,simple_interest,calculate interest on a loan of 500000 at 12 percent simple annual interest for 2 years
+Find the total amount using simple interest on 75000 at 6 percent for 5 years,simple_interest,find the total amount using simple interest on 75000 at 6 percent for 5 years
+Calculate compound interest on 100000 at 10 percent for 3 years,compound_interest,calculate compound interest on 100000 at 10 percent for 3 years
+Find the final amount if 50000 is invested at 8 percent compounded annually for 5 years,compound_interest,find the final amount if 50000 is invested at 8 percent compounded annually for 5 years
+How much compound interest will I earn on 200000 at 6 percent for 2 years,compound_interest,how much compound interest will i earn on 200000 at 6 percent for 2 years
+Calculate the maturity amount with annual compounding at 7 percent,compound_interest,calculate the maturity amount with annual compounding at 7 percent
+Find the interest earned when my investment grows with quarterly compounding,compound_interest,find the interest earned when my investment grows with quarterly compounding
+Calculate monthly EMI for a loan of 500000 at 10 percent for 5 years,loan_emi,calculate monthly emi for a loan of 500000 at 10 percent for 5 years
+What will be my monthly installment for a home loan of 2000000,loan_emi,what will be my monthly installment for a home loan of 2000000
+Find the EMI on a car loan of 800000 at 9 percent annual interest for 4 years,loan_emi,find the emi on a car loan of 800000 at 9 percent annual interest for 4 years
+Calculate the monthly payment for a personal loan of 300000 over 3 years,loan_emi,calculate the monthly payment for a personal loan of 300000 over 3 years
+How much should I pay every month to repay a loan of 1000000 in 10 years,loan_emi,how much should i pay every month to repay a loan of 1000000 in 10 years
+Calculate 15 percent of 80000,percentage,calculate 15 percent of 80000
+What is 20 percent of 50000,percentage,what is 20 percent of 50000
+Find the percentage increase from 100 to 150,percentage,find the percentage increase from 100 to 150
+Calculate a 10 percent discount on a product costing 5000,percentage,calculate a 10 percent discount on a product costing 5000
+What percentage of 200 is 50,percentage,what percentage of 200 is 50
+Find simple interest on ₹80000 at 9 percent for 3 years,simple_interest,find simple interest on inr 80000 at 9 percent for 3 years
+A person deposits 40000 at a simple interest rate of 7 percent for 6 years. Find the interest,simple_interest,a person deposits 40000 at a simple interest rate of 7 percent for 6 years find the interest
+How much will I owe after borrowing 60000 at 5 percent simple interest for 2 years,simple_interest,how much will i owe after borrowing 60000 at 5 percent simple interest for 2 years
+Calculate the simple interest earned on 150000 at 12 percent for 18 months,simple_interest,calculate the simple interest earned on 150000 at 12 percent for 18 months
+A loan of 90000 carries 8 percent simple annual interest. Calculate the interest for 4 years,simple_interest,a loan of 90000 carries 8 percent simple annual interest calculate the interest for 4 years
+An investment of 80000 earns 10 percent interest compounded annually for 2 years. Find its final value,compound_interest,an investment of 80000 earns 10 percent interest compounded annually for 2 years find its final value
+Calculate the compound interest on 120000 at 5 percent for 4 years,compound_interest,calculate the compound interest on 120000 at 5 percent for 4 years
+What is the maturity value of 60000 invested at 8 percent compounded annually for 3 years,compound_interest,what is the maturity value of 60000 invested at 8 percent compounded annually for 3 years
+Find the amount after 2 years if 50000 grows at 6 percent compounded annually,compound_interest,find the amount after 2 years if 50000 grows at 6 percent compounded annually
+Calculate the compound interest on 250000 at 9 percent compounded half yearly for 2 years,compound_interest,calculate the compound interest on 250000 at 9 percent compounded half yearly for 2 years
+A borrower takes a loan of 700000 at 11 percent annual interest for 6 years. Find the monthly EMI,loan_emi,a borrower takes a loan of 700000 at 11 percent annual interest for 6 years find the monthly emi
+What is the monthly EMI for a 1500000 loan at 8 percent annual interest over 15 years,loan_emi,what is the monthly emi for a 1500000 loan at 8 percent annual interest over 15 years
+Calculate the monthly installment for a 450000 vehicle loan at 10 percent for 5 years,loan_emi,calculate the monthly installment for a 450000 vehicle loan at 10 percent for 5 years
+Find the monthly repayment amount for a 250000 personal loan at 12 percent for 2 years,loan_emi,find the monthly repayment amount for a 250000 personal loan at 12 percent for 2 years
+How much EMI will I pay on a loan of 900000 at 9 percent interest over 7 years,loan_emi,how much emi will i pay on a loan of 900000 at 9 percent interest over 7 years
+Find 25 percent of 64000,percentage,find 25 percent of 64000
+A product costs 12000 and has a discount of 15 percent. Calculate the discount amount,percentage,a product costs 12000 and has a discount of 15 percent calculate the discount amount
+Calculate the percentage increase from 800 to 1000,percentage,calculate the percentage increase from 800 to 1000
+"Out of 500 students, 350 passed. Find the pass percentage",percentage,out of 500 students 350 passed find the pass percentage
+A salary increases from 30000 to 36000. Calculate the percentage increase,percentage,a salary increases from 30000 to 36000. calculate the percentage increase
+Calculate the interest earned on 60000 at 7 percent simple interest for 3 years,simple_interest,calculate the interest earned on 60000 at 7 percent simple interest for 3 years
+A deposit of 120000 earns simple interest at 9 percent annually for 2 years. Find the interest,simple_interest,a deposit of 120000 earns simple interest at 9 percent annually for 2 years find the interest
+Find the total repayment on 40000 borrowed at 6 percent simple annual interest for 5 years,simple_interest,find the total repayment on 40000 borrowed at 6 percent simple annual interest for 5 years
+A bank offers 8 percent simple interest on a deposit of 90000 for 4 years. Calculate the maturity amount,simple_interest,a bank offers 8 percent simple interest on a deposit of 90000 for 4 years calculate the maturity amount
+How much interest will accumulate on 150000 at a simple annual rate of 11 percent over 18 months,simple_interest,how much interest will accumulate on 150000 at a simple annual rate of 11 percent over 18 months
+A person invests 75000 for 6 years at 5 percent simple interest. Calculate the final amount,simple_interest,a person invests 75000 for 6 years at 5 percent simple interest calculate the final amount
+Calculate the principal if the simple interest is 12000 at 10 percent per year for 2 years,simple_interest,calculate the principal if the simple interest is 12000 at 10 percent per year for 2 years
+At what annual simple interest rate will 50000 earn 10000 in 4 years,simple_interest,at what annual simple interest rate will 50000 earn 10000 in 4 years
+How many years will it take for 80000 to earn 16000 at 5 percent simple interest,simple_interest,how many years will it take for 80000 to earn 16000 at 5 percent simple interest
+Find the simple interest on 250000 at 4.5 percent annually for 3 years,simple_interest,find the simple interest on 250000 at 4.5 percent annually for 3 years
+Calculate the final balance of 70000 invested at 8 percent compounded annually for 4 years,compound_interest,calculate the final balance of 70000 invested at 8 percent compounded annually for 4 years
+A savings account has 100000 at 6 percent compound interest for 3 years. Find the maturity value,compound_interest,a savings account has 100000 at 6 percent compound interest for 3 years find the maturity value
+Find the interest earned on 50000 compounded quarterly at 8 percent for 2 years,compound_interest,find the interest earned on 50000 compounded quarterly at 8 percent for 2 years
+An investment doubles through compound growth. Calculate its value after 5 years at 10 percent annually,compound_interest,an investment doubles through compound growth calculate its value after 5 years at 10 percent annually
+Calculate the accumulated amount on 150000 at 7 percent compounded half yearly for 3 years,compound_interest,calculate the accumulated amount on 150000 at 7 percent compounded half yearly for 3 years
+How much will 80000 grow to at 5 percent compound interest over 6 years,compound_interest,how much will 80000 grow to at 5 percent compound interest over 6 years
+Find the principal required to obtain 200000 after 4 years at 10 percent compound interest,compound_interest,find the principal required to obtain 200000 after 4 years at 10 percent compound interest
+At what annual compound interest rate will 50000 become 60500 in 2 years,compound_interest,at what annual compound interest rate will 50000 become 60500 in 2 years
+How long will 100000 take to grow to 121000 at 10 percent compound interest annually,compound_interest,how long will 100000 take to grow to 121000 at 10 percent compound interest annually
+A deposit of 250000 earns 9 percent compounded monthly for 2 years. Find the final balance,compound_interest,a deposit of 250000 earns 9 percent compounded monthly for 2 years find the final balance
+Calculate the monthly installment for a 600000 loan at 9 percent annual interest over 5 years,loan_emi,calculate the monthly installment for a 600000 loan at 9 percent annual interest over 5 years
+A person borrows 1200000 at 10 percent interest for 10 years. Find the monthly EMI,loan_emi,a person borrows 1200000 at 10 percent interest for 10 years find the monthly emi
+What monthly payment is required to repay a 350000 loan at 12 percent over 3 years,loan_emi,what monthly payment is required to repay a 350000 loan at 12 percent over 3 years
+Find the EMI for a housing loan of 2500000 at 8.5 percent annual interest over 20 years,loan_emi,find the emi for a housing loan of 2500000 at 8.5 percent annual interest over 20 years
+Calculate the monthly repayment on 800000 at 11 percent interest for 7 years,loan_emi,calculate the monthly repayment on 800000 at 11 percent interest for 7 years
+A bank provides a car loan of 500000 at 9.5 percent for 4 years. Calculate the monthly installment,loan_emi,a bank provides a car loan of 500000 at 9.5 percent for 4 years calculate the monthly installment
+How much must be paid each month to repay 1500000 at 7 percent annual interest over 15 years,loan_emi,how much must be paid each month to repay 1500000 at 7 percent annual interest over 15 years
+Find the loan amount if the monthly EMI is 15000 at 10 percent annual interest for 5 years,loan_emi,find the loan amount if the monthly emi is 15000 at 10 percent annual interest for 5 years
+How many months will it take to repay a loan of 400000 with an EMI of 10000 at 12 percent annual interest,loan_emi,how many months will it take to repay a loan of 400000 with an emi of 10000 at 12 percent annual interest
+Calculate the monthly EMI on a personal loan of 275000 at 13 percent annual interest over 2 years,loan_emi,calculate the monthly emi on a personal loan of 275000 at 13 percent annual interest over 2 years
+Calculate 18 percent of 45000,percentage,calculate 18 percent of 45000
+A shopkeeper offers a discount of 20 percent on an item priced at 8000. Find the discount amount,percentage,a shopkeeper offers a discount of 20 percent on an item priced at 8000. find the discount amount
+A product price increases from 500 to 650. Calculate the percentage increase,percentage,a product price increases from 500 to 650. calculate the percentage increase
+A student's score is 420 out of 500. Find the percentage obtained,percentage,a student s score is 420 out of 500. find the percentage obtained
+What is 35 percent of 120000,percentage,what is 35 percent of 120000
+A salary decreases from 50000 to 45000. Calculate the percentage decrease,percentage,a salary decreases from 50000 to 45000. calculate the percentage decrease
+Find the original price if a product costs 7200 after a 10 percent discount,percentage,find the original price if a product costs 7200 after a 10 percent discount
+The population increases from 20000 to 23000. Find the percentage increase,percentage,the population increases from 20000 to 23000. find the percentage increase
+A company achieves 75 percent of its sales target of 400000. Calculate its sales,percentage,a company achieves 75 percent of its sales target of 400000. calculate its sales
+What percentage of 800 is 120,percentage,what percentage of 800 is 120
+Calculate the simple interest earned on 45000 at 8 percent for 5 years,simple_interest,calculate the simple interest earned on 45000 at 8 percent for 5 years
+A person invests 200000 at 6.5 percent simple interest for 4 years. Find the final amount,simple_interest,a person invests 200000 at 6.5 percent simple interest for 4 years find the final amount
+Find the interest on a deposit of 95000 earning 7 percent simple interest over 30 months,simple_interest,find the interest on a deposit of 95000 earning 7 percent simple interest over 30 months
+A borrower pays 18000 as simple interest on a principal of 60000 over 3 years. Find the annual rate,simple_interest,a borrower pays 18000 as simple interest on a principal of 60000 over 3 years find the annual rate
+How much principal is needed to earn 24000 simple interest at 8 percent over 5 years,simple_interest,how much principal is needed to earn 24000 simple interest at 8 percent over 5 years
+An investment earns 15000 simple interest at 5 percent annually in 6 years. Find the invested amount,simple_interest,an investment earns 15000 simple interest at 5 percent annually in 6 years find the invested amount
+Calculate the duration required for 100000 to earn 25000 at 5 percent simple interest,simple_interest,calculate the duration required for 100000 to earn 25000 at 5 percent simple interest
+A sum of money becomes 72000 after earning 12000 simple interest at 10 percent annually. Find the original principal,simple_interest,a sum of money becomes 72000 after earning 12000 simple interest at 10 percent annually find the original principal
+Find the simple interest on 175000 at 8.5 percent for 2 years and 6 months,simple_interest,find the simple interest on 175000 at 8.5 percent for 2 years and 6 months
+A loan of 350000 is charged 9 percent simple annual interest for 15 months. Calculate the total interest,simple_interest,a loan of 350000 is charged 9 percent simple annual interest for 15 months calculate the total interest
+Find the compound interest on 90000 at 7 percent annually for 5 years,compound_interest,find the compound interest on 90000 at 7 percent annually for 5 years
+A deposit of 125000 grows at 8 percent compounded annually for 3 years. Find the final value,compound_interest,a deposit of 125000 grows at 8 percent compounded annually for 3 years find the final value
+Calculate the maturity amount of 60000 invested at 6 percent compounded quarterly for 4 years,compound_interest,calculate the maturity amount of 60000 invested at 6 percent compounded quarterly for 4 years
+Find the annual compound interest rate if 100000 becomes 121000 in 2 years,compound_interest,find the annual compound interest rate if 100000 becomes 121000 in 2 years
+How much should be invested today to receive 150000 after 3 years at 10 percent compound interest,compound_interest,how much should be invested today to receive 150000 after 3 years at 10 percent compound interest
+Calculate the value of 200000 after 5 years at 9 percent compounded half yearly,compound_interest,calculate the value of 200000 after 5 years at 9 percent compounded half yearly
+An investment of 75000 earns compound interest at 5 percent annually. Find its value after 8 years,compound_interest,an investment of 75000 earns compound interest at 5 percent annually find its value after 8 years
+Find the number of years required for 50000 to become 66550 at 10 percent compound interest,compound_interest,find the number of years required for 50000 to become 66550 at 10 percent compound interest
+Calculate the compound interest earned on 180000 at 12 percent compounded monthly for 2 years,compound_interest,calculate the compound interest earned on 180000 at 12 percent compounded monthly for 2 years
+A savings balance of 40000 grows to 50000 in 3 years. Find the annual compound interest rate,compound_interest,a savings balance of 40000 grows to 50000 in 3 years find the annual compound interest rate
+Find the monthly EMI for a loan of 850000 at 10 percent annual interest over 6 years,loan_emi,find the monthly emi for a loan of 850000 at 10 percent annual interest over 6 years
+A home buyer borrows 3000000 at 8 percent annually for 25 years. Calculate the monthly repayment,loan_emi,a home buyer borrows 3000000 at 8 percent annually for 25 years calculate the monthly repayment
+Calculate the monthly installment on 425000 at 11 percent annual interest for 4 years,loan_emi,calculate the monthly installment on 425000 at 11 percent annual interest for 4 years
+What is the EMI on a personal loan of 180000 at 14 percent annual interest over 3 years,loan_emi,what is the emi on a personal loan of 180000 at 14 percent annual interest over 3 years
+A bank offers a vehicle loan of 950000 at 9 percent for 7 years. Find the monthly EMI,loan_emi,a bank offers a vehicle loan of 950000 at 9 percent for 7 years find the monthly emi
+Find the monthly payment required to repay 650000 at 12 percent annual interest over 5 years,loan_emi,find the monthly payment required to repay 650000 at 12 percent annual interest over 5 years
+Calculate the loan amount supported by a monthly EMI of 20000 at 9 percent annual interest for 10 years,loan_emi,calculate the loan amount supported by a monthly emi of 20000 at 9 percent annual interest for 10 years
+A borrower pays 12500 every month on a loan at 10 percent annual interest. Find the repayment duration for a loan of 500000,loan_emi,a borrower pays 12500 every month on a loan at 10 percent annual interest find the repayment duration for a loan of 500000
+How much interest will be paid in total on a 700000 loan at 8 percent annual interest over 5 years with monthly installments,loan_emi,how much interest will be paid in total on a 700000 loan at 8 percent annual interest over 5 years with monthly installments
+Calculate the EMI for a student loan of 600000 at 7.5 percent annual interest over 8 years,loan_emi,calculate the emi for a student loan of 600000 at 7.5 percent annual interest over 8 years
+Calculate 12 percent of 75000,percentage,calculate 12 percent of 75000
+A product originally costs 15000 and is sold at a 25 percent discount. Find the selling price,percentage,a product originally costs 15000 and is sold at a 25 percent discount find the selling price
+The price of a laptop rises from 40000 to 46000. Find the percentage increase,percentage,the price of a laptop rises from 40000 to 46000. find the percentage increase
+A student scores 360 marks out of 450. Calculate the percentage score,percentage,a student scores 360 marks out of 450. calculate the percentage score
+A company's revenue falls from 800000 to 680000. Calculate the percentage decrease,percentage,a company s revenue falls from 800000 to 680000. calculate the percentage decrease
+Find the original amount if 15 percent of it equals 9000,percentage,find the original amount if 15 percent of it equals 9000
+A population of 50000 increases by 8 percent. Calculate the new population,percentage,a population of 50000 increases by 8 percent calculate the new population
+An item is sold for 5400 after a 10 percent discount. Find its original price,percentage,an item is sold for 5400 after a 10 percent discount find its original price
+A worker's monthly salary increases from 25000 to 28750. Find the percentage increase,percentage,a worker s monthly salary increases from 25000 to 28750. find the percentage increase
+"If 45 is 15 percent of a number, find the number",percentage,if 45 is 15 percent of a number find the number
+Calculate the simple interest on Rs 25000 at 6 percent per year for 3 years,simple_interest,calculate the simple interest on rs 25000 at 6 percent per year for 3 years
+Find the simple interest earned on Rs 45000 at 8 percent annually for 2 years,simple_interest,find the simple interest earned on rs 45000 at 8 percent annually for 2 years
+A sum of Rs 60000 is invested at a simple interest rate of 5 percent for 4 years. Find the interest,simple_interest,a sum of rs 60000 is invested at a simple interest rate of 5 percent for 4 years find the interest
+How much interest will Rs 120000 generate at 9 percent simple interest in 18 months,simple_interest,how much interest will rs 120000 generate at 9 percent simple interest in 18 months
+A person deposits Rs 35000 at 7 percent simple interest. Calculate the interest after 5 years,simple_interest,a person deposits rs 35000 at 7 percent simple interest calculate the interest after 5 years
+Find the principal that earns Rs 9000 as simple interest at 6 percent in 3 years,simple_interest,find the principal that earns rs 9000 as simple interest at 6 percent in 3 years
+At what annual simple interest rate will Rs 50000 earn Rs 10000 in 4 years,simple_interest,at what annual simple interest rate will rs 50000 earn rs 10000 in 4 years
+How long will Rs 80000 take to earn Rs 20000 at 5 percent simple interest,simple_interest,how long will rs 80000 take to earn rs 20000 at 5 percent simple interest
+An investment of Rs 15000 earns simple interest of Rs 2700 in 3 years. Find the annual rate,simple_interest,an investment of rs 15000 earns simple interest of rs 2700 in 3 years find the annual rate
+Calculate the total amount after 2 years if Rs 40000 is invested at 10 percent simple interest,simple_interest,calculate the total amount after 2 years if rs 40000 is invested at 10 percent simple interest
+Find the compound interest on Rs 20000 at 5 percent annually for 3 years,compound_interest,find the compound interest on rs 20000 at 5 percent annually for 3 years
+Calculate the amount obtained by compounding Rs 50000 at 8 percent per year for 2 years,compound_interest,calculate the amount obtained by compounding rs 50000 at 8 percent per year for 2 years
+A bank offers 7 percent annual compound interest on Rs 75000. Find the interest after 4 years,compound_interest,a bank offers 7 percent annual compound interest on rs 75000. find the interest after 4 years
+How much will Rs 30000 grow to in 3 years at 10 percent compounded annually,compound_interest,how much will rs 30000 grow to in 3 years at 10 percent compounded annually
+Calculate compound interest on Rs 100000 at 6 percent for 2 years with yearly compounding,compound_interest,calculate compound interest on rs 100000 at 6 percent for 2 years with yearly compounding
+An amount of Rs 40000 is invested at 5 percent compounded quarterly for one year. Find the final amount,compound_interest,an amount of rs 40000 is invested at 5 percent compounded quarterly for one year find the final amount
+Find the principal if the compound amount is Rs 12100 after 2 years at 10 percent annually,compound_interest,find the principal if the compound amount is rs 12100 after 2 years at 10 percent annually
+What is the effective growth of Rs 60000 at 4 percent compound interest over 5 years,compound_interest,what is the effective growth of rs 60000 at 4 percent compound interest over 5 years
+A deposit of Rs 25000 earns interest compounded half yearly at 8 percent annually for 2 years. Find the interest,compound_interest,a deposit of rs 25000 earns interest compounded half yearly at 8 percent annually for 2 years find the interest
+Compare the final amount of Rs 80000 invested at 5 percent compound interest for 4 years,compound_interest,compare the final amount of rs 80000 invested at 5 percent compound interest for 4 years
+Find the monthly EMI for a home loan of Rs 1200000 at 9 percent annual interest over 10 years,loan_emi,find the monthly emi for a home loan of rs 1200000 at 9 percent annual interest over 10 years
+How much should be paid every month to repay Rs 300000 over 3 years at 12 percent annual interest,loan_emi,how much should be paid every month to repay rs 300000 over 3 years at 12 percent annual interest
+Calculate the fixed monthly installment on a car loan of Rs 650000 for 5 years at 8 percent interest,loan_emi,calculate the fixed monthly installment on a car loan of rs 650000 for 5 years at 8 percent interest
+A borrower takes Rs 900000 from a bank at 10 percent annual interest for 15 years. Find the monthly repayment,loan_emi,a borrower takes rs 900000 from a bank at 10 percent annual interest for 15 years find the monthly repayment
+What is the monthly payment for a personal loan of Rs 200000 at 11 percent interest over 4 years,loan_emi,what is the monthly payment for a personal loan of rs 200000 at 11 percent interest over 4 years
+Determine the EMI for borrowing Rs 1500000 at an annual rate of 8.5 percent for 20 years,loan_emi,determine the emi for borrowing rs 1500000 at an annual rate of 8.5 percent for 20 years
+A loan of Rs 450000 must be repaid in 60 monthly installments at 9 percent annual interest. Calculate the EMI,loan_emi,a loan of rs 450000 must be repaid in 60 monthly installments at 9 percent annual interest calculate the emi
+Find the monthly amount needed to clear a loan of Rs 800000 in 8 years at 10 percent interest,loan_emi,find the monthly amount needed to clear a loan of rs 800000 in 8 years at 10 percent interest
+How much will a person pay each month for a Rs 500000 loan over 5 years at 7 percent annual interest,loan_emi,how much will a person pay each month for a rs 500000 loan over 5 years at 7 percent annual interest
+Calculate the monthly installment for a vehicle loan of Rs 350000 at 9 percent interest for 4 years,loan_emi,calculate the monthly installment for a vehicle loan of rs 350000 at 9 percent interest for 4 years
+What is 15 percent of Rs 80000,percentage,what is 15 percent of rs 80000
+A product costs Rs 2400 and its price increases by 12 percent. Find the new price,percentage,a product costs rs 2400 and its price increases by 12 percent find the new price
+An item priced at Rs 5000 is sold with a 20 percent discount. Calculate its selling price,percentage,an item priced at rs 5000 is sold with a 20 percent discount calculate its selling price
+A student scores 360 marks out of 450. Find the percentage score,percentage,a student scores 360 marks out of 450. find the percentage score
+The population of a town rises from 40000 to 46000. Calculate the percentage increase,percentage,the population of a town rises from 40000 to 46000. calculate the percentage increase
+A shopkeeper gives a discount of 15 percent on a product costing Rs 8000. Find the discount amount,percentage,a shopkeeper gives a discount of 15 percent on a product costing rs 8000. find the discount amount
+If 25 percent of a number is 7500 find the original number,percentage,if 25 percent of a number is 7500 find the original number
+A salary of Rs 30000 is increased by 10 percent. Calculate the revised salary,percentage,a salary of rs 30000 is increased by 10 percent calculate the revised salary
+A bill of Rs 2500 has an additional tax of 18 percent. Find the total bill amount,percentage,a bill of rs 2500 has an additional tax of 18 percent find the total bill amount
+What percentage of 500 is 85,percentage,what percentage of 500 is 85
+Find the interest earned on Rs 18000 at 4 percent per annum for 5 years,simple_interest,find the interest earned on rs 18000 at 4 percent per annum for 5 years
+A lender gives Rs 90000 at 6 percent simple interest for 2 years. Calculate the interest,simple_interest,a lender gives rs 90000 at 6 percent simple interest for 2 years calculate the interest
+What will be the simple interest on Rs 125000 at 8 percent for 3 years,simple_interest,what will be the simple interest on rs 125000 at 8 percent for 3 years
+Calculate the interest generated by Rs 55000 at 7.5 percent annually over 4 years,simple_interest,calculate the interest generated by rs 55000 at 7.5 percent annually over 4 years
+A person invests Rs 72000 at 9 percent simple interest. How much interest is earned in 2 years,simple_interest,a person invests rs 72000 at 9 percent simple interest how much interest is earned in 2 years
+Find the interest payable on a principal of Rs 240000 at 5 percent for 18 months,simple_interest,find the interest payable on a principal of rs 240000 at 5 percent for 18 months
+How much interest does Rs 36000 generate in 8 years at 3 percent simple interest,simple_interest,how much interest does rs 36000 generate in 8 years at 3 percent simple interest
+A sum of Rs 95000 is lent at 11 percent simple interest for 2 years. Find the interest,simple_interest,a sum of rs 95000 is lent at 11 percent simple interest for 2 years find the interest
+Calculate simple interest on Rs 68000 at 12 percent per annum for 15 months,simple_interest,calculate simple interest on rs 68000 at 12 percent per annum for 15 months
+How much extra money will Rs 42000 earn at 6 percent simple interest in 30 months,simple_interest,how much extra money will rs 42000 earn at 6 percent simple interest in 30 months
+An amount becomes Rs 56000 after earning simple interest of Rs 8000. Find the original principal,simple_interest,an amount becomes rs 56000 after earning simple interest of rs 8000. find the original principal
+A principal earns Rs 15000 interest at 5 percent simple interest over 5 years. Find the principal,simple_interest,a principal earns rs 15000 interest at 5 percent simple interest over 5 years find the principal
+The simple interest on a sum is Rs 7200 at 8 percent for 3 years. Calculate the sum invested,simple_interest,the simple interest on a sum is rs 7200 at 8 percent for 3 years calculate the sum invested
+Find the original amount if the interest earned is Rs 12600 at 7 percent for 4 years,simple_interest,find the original amount if the interest earned is rs 12600 at 7 percent for 4 years
+A deposit earns Rs 5400 simple interest in 2 years at 9 percent. What was the deposited amount,simple_interest,a deposit earns rs 5400 simple interest in 2 years at 9 percent what was the deposited amount
+At what annual simple interest rate will Rs 60000 produce Rs 18000 interest in 5 years,simple_interest,at what annual simple interest rate will rs 60000 produce rs 18000 interest in 5 years
+A loan of Rs 40000 generates Rs 6000 simple interest in 3 years. Find the yearly interest rate,simple_interest,a loan of rs 40000 generates rs 6000 simple interest in 3 years find the yearly interest rate
+Determine the annual rate if Rs 85000 earns Rs 17000 simple interest in 4 years,simple_interest,determine the annual rate if rs 85000 earns rs 17000 simple interest in 4 years
+Rs 25000 earns Rs 5000 interest over 4 years. Calculate the simple interest rate,simple_interest,rs 25000 earns rs 5000 interest over 4 years calculate the simple interest rate
+What rate of simple interest is needed for Rs 120000 to earn Rs 24000 in 2 years,simple_interest,what rate of simple interest is needed for rs 120000 to earn rs 24000 in 2 years
+For how many years should Rs 45000 be invested at 8 percent simple interest to earn Rs 10800,simple_interest,for how many years should rs 45000 be invested at 8 percent simple interest to earn rs 10800
+How long will Rs 70000 take to generate Rs 14000 interest at 5 percent simple interest,simple_interest,how long will rs 70000 take to generate rs 14000 interest at 5 percent simple interest
+A sum of Rs 30000 earns Rs 9000 at 10 percent simple interest. Find the time period,simple_interest,a sum of rs 30000 earns rs 9000 at 10 percent simple interest find the time period
+Find the investment duration if Rs 80000 earns Rs 16000 at 5 percent simple interest,simple_interest,find the investment duration if rs 80000 earns rs 16000 at 5 percent simple interest
+How many years are required for Rs 50000 to earn Rs 12500 at 5 percent simple interest,simple_interest,how many years are required for rs 50000 to earn rs 12500 at 5 percent simple interest
+A person borrows Rs 65000 at 6 percent simple interest. After how long will the interest reach Rs 11700,simple_interest,a person borrows rs 65000 at 6 percent simple interest after how long will the interest reach rs 11700
+"If Rs 100000 is invested at 4 percent simple interest, how long until it earns Rs 20000",simple_interest,if rs 100000 is invested at 4 percent simple interest how long until it earns rs 20000
+Calculate the number of months needed for Rs 24000 to earn Rs 2400 at 5 percent simple interest,simple_interest,calculate the number of months needed for rs 24000 to earn rs 2400 at 5 percent simple interest
+A sum earns Rs 8400 interest at 7 percent on a principal of Rs 40000. Find the investment period,simple_interest,a sum earns rs 8400 interest at 7 percent on a principal of rs 40000. find the investment period
+Determine the time required for Rs 150000 to earn Rs 45000 at 10 percent simple interest,simple_interest,determine the time required for rs 150000 to earn rs 45000 at 10 percent simple interest
+What total amount will be received on Rs 60000 invested at 8 percent simple interest for 3 years,simple_interest,what total amount will be received on rs 60000 invested at 8 percent simple interest for 3 years
+Find the maturity value of Rs 85000 at 6 percent simple interest after 4 years,simple_interest,find the maturity value of rs 85000 at 6 percent simple interest after 4 years
+A person lends Rs 40000 at 10 percent simple interest for 2 years. How much money will be returned,simple_interest,a person lends rs 40000 at 10 percent simple interest for 2 years how much money will be returned
+Calculate the principal plus interest on Rs 125000 at 7 percent simple interest for 3 years,simple_interest,calculate the principal plus interest on rs 125000 at 7 percent simple interest for 3 years
+What is the final value of an investment of Rs 30000 at 5 percent simple interest after 6 years,simple_interest,what is the final value of an investment of rs 30000 at 5 percent simple interest after 6 years
+A bank deposit of Rs 95000 earns 4 percent simple interest annually for 5 years. Find the total amount,simple_interest,a bank deposit of rs 95000 earns 4 percent simple interest annually for 5 years find the total amount
+"Find the simple interest when the final amount is Rs 72000, principal is Rs 60000 and time is 4 years",simple_interest,find the simple interest when the final amount is rs 72000 principal is rs 60000 and time is 4 years
+The amount repaid after 3 years is Rs 69000 on a principal of Rs 60000. Find the simple interest,simple_interest,the amount repaid after 3 years is rs 69000 on a principal of rs 60000. find the simple interest
+A borrower returns Rs 88000 after borrowing Rs 80000 for 2 years. Calculate the simple interest,simple_interest,a borrower returns rs 88000 after borrowing rs 80000 for 2 years calculate the simple interest
+An investment grows from Rs 45000 to Rs 58500 in 5 years. Find the interest earned,simple_interest,an investment grows from rs 45000 to rs 58500 in 5 years find the interest earned
+A person deposited Rs 200000 and received Rs 260000 after 5 years. Calculate the total simple interest,simple_interest,a person deposited rs 200000 and received rs 260000 after 5 years calculate the total simple interest
+Find the simple interest on Rs 50000 at 6 percent per annum for 9 months,simple_interest,find the simple interest on rs 50000 at 6 percent per annum for 9 months
+Calculate interest on Rs 75000 at 8 percent for 45 days using a 365-day year,simple_interest,calculate interest on rs 75000 at 8 percent for 45 days using a 365 day year
+A principal of Rs 32000 is invested at 10 percent simple interest for 6 months. Find the interest,simple_interest,a principal of rs 32000 is invested at 10 percent simple interest for 6 months find the interest
+What interest is earned on Rs 110000 at 7 percent for 2 years and 6 months,simple_interest,what interest is earned on rs 110000 at 7 percent for 2 years and 6 months
+Find the simple interest for Rs 48000 at 5.5 percent annually over 3 years,simple_interest,find the simple interest for rs 48000 at 5.5 percent annually over 3 years
+Calculate the interest on Rs 90000 at 4.5 percent per year for 8 years,simple_interest,calculate the interest on rs 90000 at 4.5 percent per year for 8 years
+A person lends Rs 150000 at 12 percent simple interest for 9 months. Find the interest,simple_interest,a person lends rs 150000 at 12 percent simple interest for 9 months find the interest
+How much interest is generated by Rs 28000 at 15 percent simple interest over 2 years,simple_interest,how much interest is generated by rs 28000 at 15 percent simple interest over 2 years
+Find the simple interest on Rs 64000 at 3.5 percent for 4 years,simple_interest,find the simple interest on rs 64000 at 3.5 percent for 4 years
+A principal of Rs 175000 earns interest at 6.5 percent simple interest for 3 years. Calculate the interest,simple_interest,a principal of rs 175000 earns interest at 6.5 percent simple interest for 3 years calculate the interest
+What interest will be earned on Rs 52000 at 9.5 percent simple interest for 2 years,simple_interest,what interest will be earned on rs 52000 at 9.5 percent simple interest for 2 years
+Calculate simple interest for Rs 88000 at 5 percent over 7 years,simple_interest,calculate simple interest for rs 88000 at 5 percent over 7 years
+A loan of Rs 135000 carries simple interest at 8.5 percent for 18 months. Find the interest,simple_interest,a loan of rs 135000 carries simple interest at 8.5 percent for 18 months find the interest
+How much interest does Rs 46000 earn at 11 percent simple interest over 3 years,simple_interest,how much interest does rs 46000 earn at 11 percent simple interest over 3 years
+Determine the interest on Rs 210000 at 4 percent simple interest for 6 years,simple_interest,determine the interest on rs 210000 at 4 percent simple interest for 6 years
+Find the simple interest generated by Rs 39000 at 7 percent over 30 months,simple_interest,find the simple interest generated by rs 39000 at 7 percent over 30 months
+A sum of Rs 160000 is invested at 5.5 percent simple interest for 4 years. Find the interest,simple_interest,a sum of rs 160000 is invested at 5.5 percent simple interest for 4 years find the interest
+Calculate the simple interest on Rs 57000 at 8 percent for 15 months,simple_interest,calculate the simple interest on rs 57000 at 8 percent for 15 months
+A principal of Rs 72000 earns Rs 12960 at 6 percent simple interest. Find the investment period,simple_interest,a principal of rs 72000 earns rs 12960 at 6 percent simple interest find the investment period
+Find the compound interest on Rs 40000 at 6 percent annually for 3 years,compound_interest,find the compound interest on rs 40000 at 6 percent annually for 3 years
+Calculate the interest earned on Rs 85000 at 9 percent compounded annually for 2 years,compound_interest,calculate the interest earned on rs 85000 at 9 percent compounded annually for 2 years
+A bank deposits Rs 60000 at 7 percent compound interest. Find the interest after 4 years,compound_interest,a bank deposits rs 60000 at 7 percent compound interest find the interest after 4 years
+How much compound interest will Rs 120000 earn at 5 percent annually in 3 years,compound_interest,how much compound interest will rs 120000 earn at 5 percent annually in 3 years
+Calculate the compound interest on Rs 25000 at 12 percent for 2 years,compound_interest,calculate the compound interest on rs 25000 at 12 percent for 2 years
+Find the interest on Rs 95000 compounded annually at 8 percent for 5 years,compound_interest,find the interest on rs 95000 compounded annually at 8 percent for 5 years
+A sum of Rs 70000 is invested at 10 percent compound interest for 3 years. Find the interest,compound_interest,a sum of rs 70000 is invested at 10 percent compound interest for 3 years find the interest
+Determine the compound interest on Rs 150000 at 6.5 percent for 2 years,compound_interest,determine the compound interest on rs 150000 at 6.5 percent for 2 years
+What interest will Rs 32000 earn at 4 percent compounded annually over 5 years,compound_interest,what interest will rs 32000 earn at 4 percent compounded annually over 5 years
+Calculate the compound interest generated by Rs 55000 at 11 percent for 2 years,compound_interest,calculate the compound interest generated by rs 55000 at 11 percent for 2 years
+Find the final amount of Rs 45000 invested at 8 percent compound interest for 3 years,compound_interest,find the final amount of rs 45000 invested at 8 percent compound interest for 3 years
+What will Rs 80000 become after 4 years at 6 percent compounded annually,compound_interest,what will rs 80000 become after 4 years at 6 percent compounded annually
+Calculate the maturity value of Rs 100000 at 7 percent compound interest over 5 years,compound_interest,calculate the maturity value of rs 100000 at 7 percent compound interest over 5 years
+A deposit of Rs 35000 grows at 9 percent compound interest for 2 years. Find the final amount,compound_interest,a deposit of rs 35000 grows at 9 percent compound interest for 2 years find the final amount
+How much money will be received from Rs 75000 invested at 5 percent compound interest for 6 years,compound_interest,how much money will be received from rs 75000 invested at 5 percent compound interest for 6 years
+Find the accumulated value of Rs 60000 at 10 percent compounded annually for 3 years,compound_interest,find the accumulated value of rs 60000 at 10 percent compounded annually for 3 years
+An investment of Rs 125000 earns compound interest at 8 percent for 2 years. Find the amount,compound_interest,an investment of rs 125000 earns compound interest at 8 percent for 2 years find the amount
+Calculate the total balance after investing Rs 28000 at 12 percent compound interest for 4 years,compound_interest,calculate the total balance after investing rs 28000 at 12 percent compound interest for 4 years
+What is the maturity amount of Rs 90000 at 4 percent compound interest after 3 years,compound_interest,what is the maturity amount of rs 90000 at 4 percent compound interest after 3 years
+Find the final value of Rs 50000 invested at 7.5 percent compound interest for 2 years,compound_interest,find the final value of rs 50000 invested at 7.5 percent compound interest for 2 years
+What principal will grow to Rs 12100 in 2 years at 10 percent compound interest,compound_interest,what principal will grow to rs 12100 in 2 years at 10 percent compound interest
+Find the original investment if the amount becomes Rs 13310 after 3 years at 10 percent annually,compound_interest,find the original investment if the amount becomes rs 13310 after 3 years at 10 percent annually
+A sum grows to Rs 14400 in 2 years at 20 percent compound interest. Calculate the principal,compound_interest,a sum grows to rs 14400 in 2 years at 20 percent compound interest calculate the principal
+Determine the initial deposit required to obtain Rs 50000 after 2 years at 5 percent compound interest,compound_interest,determine the initial deposit required to obtain rs 50000 after 2 years at 5 percent compound interest
+The compound amount is Rs 92610 after 2 years at 5 percent annually. Find the original principal,compound_interest,the compound amount is rs 92610 after 2 years at 5 percent annually find the original principal
+Find the principal that becomes Rs 172800 in 2 years at 20 percent compound interest,compound_interest,find the principal that becomes rs 172800 in 2 years at 20 percent compound interest
+An investment reaches Rs 121000 after 2 years at 10 percent compound interest. Find the starting amount,compound_interest,an investment reaches rs 121000 after 2 years at 10 percent compound interest find the starting amount
+Calculate the initial sum if the compound amount is Rs 133100 at 10 percent for 3 years,compound_interest,calculate the initial sum if the compound amount is rs 133100 at 10 percent for 3 years
+What amount must be invested at 8 percent compound interest to receive Rs 116640 after 2 years,compound_interest,what amount must be invested at 8 percent compound interest to receive rs 116640 after 2 years
+Find the principal that grows to Rs 25000 after 2 years at 4 percent compound interest,compound_interest,find the principal that grows to rs 25000 after 2 years at 4 percent compound interest
+At what annual compound interest rate will Rs 10000 become Rs 12100 in 2 years,compound_interest,at what annual compound interest rate will rs 10000 become rs 12100 in 2 years
+Find the compound interest rate if Rs 20000 grows to Rs 24200 in 2 years,compound_interest,find the compound interest rate if rs 20000 grows to rs 24200 in 2 years
+A deposit doubles to Rs 20000 in 10 years under compound interest. Find the annual rate,compound_interest,a deposit doubles to rs 20000 in 10 years under compound interest find the annual rate
+At what yearly compound rate will Rs 50000 become Rs 60500 in 2 years,compound_interest,at what yearly compound rate will rs 50000 become rs 60500 in 2 years
+Determine the annual rate if Rs 40000 increases to Rs 48400 in 2 years with annual compounding,compound_interest,determine the annual rate if rs 40000 increases to rs 48400 in 2 years with annual compounding
+Find the compound interest rate required for Rs 100000 to grow to Rs 133100 in 3 years,compound_interest,find the compound interest rate required for rs 100000 to grow to rs 133100 in 3 years
+A sum of Rs 25000 becomes Rs 30250 after 2 years. Calculate the annual compound rate,compound_interest,a sum of rs 25000 becomes rs 30250 after 2 years calculate the annual compound rate
+What yearly compound interest rate turns Rs 80000 into Rs 92610 in 3 years,compound_interest,what yearly compound interest rate turns rs 80000 into rs 92610 in 3 years
+An investment grows from Rs 30000 to Rs 36300 in 2 years. Find the compound interest rate,compound_interest,an investment grows from rs 30000 to rs 36300 in 2 years find the compound interest rate
+Find the annual rate at which Rs 60000 becomes Rs 69444 in 2 years under compound interest,compound_interest,find the annual rate at which rs 60000 becomes rs 69444 in 2 years under compound interest
+How long will Rs 10000 take to become Rs 12100 at 10 percent compound interest annually,compound_interest,how long will rs 10000 take to become rs 12100 at 10 percent compound interest annually
+Find the number of years required for Rs 50000 to grow to Rs 66550 at 10 percent compounded annually,compound_interest,find the number of years required for rs 50000 to grow to rs 66550 at 10 percent compounded annually
+A deposit of Rs 20000 grows to Rs 26620 at 10 percent compound interest. Find the duration,compound_interest,a deposit of rs 20000 grows to rs 26620 at 10 percent compound interest find the duration
+How many years are needed for Rs 40000 to become Rs 48400 at 10 percent compound interest,compound_interest,how many years are needed for rs 40000 to become rs 48400 at 10 percent compound interest
+Determine the time required for Rs 25000 to reach Rs 30250 at 10 percent annually,compound_interest,determine the time required for rs 25000 to reach rs 30250 at 10 percent annually
+"At 5 percent compound interest, how long will Rs 100000 take to become Rs 110250",compound_interest,at 5 percent compound interest how long will rs 100000 take to become rs 110250
+An investment grows from Rs 30000 to Rs 39930 at 10 percent compound interest. Find the number of years,compound_interest,an investment grows from rs 30000 to rs 39930 at 10 percent compound interest find the number of years
+Find the duration for Rs 80000 to grow to Rs 92610 at 5 percent compound interest,compound_interest,find the duration for rs 80000 to grow to rs 92610 at 5 percent compound interest
+How many years will Rs 60000 need to become Rs 79860 at 10 percent annual compounding,compound_interest,how many years will rs 60000 need to become rs 79860 at 10 percent annual compounding
+A principal of Rs 15000 becomes Rs 18150 at 10 percent compound interest. Calculate the time,compound_interest,a principal of rs 15000 becomes rs 18150 at 10 percent compound interest calculate the time
+Calculate compound interest on Rs 50000 at 8 percent compounded half yearly for 2 years,compound_interest,calculate compound interest on rs 50000 at 8 percent compounded half yearly for 2 years
+Find the amount on Rs 80000 at 12 percent annual interest compounded quarterly for one year,compound_interest,find the amount on rs 80000 at 12 percent annual interest compounded quarterly for one year
+A deposit of Rs 40000 earns interest at 6 percent compounded half yearly for 3 years. Find the interest,compound_interest,a deposit of rs 40000 earns interest at 6 percent compounded half yearly for 3 years find the interest
+Calculate the final amount of Rs 60000 at 10 percent compounded quarterly for 2 years,compound_interest,calculate the final amount of rs 60000 at 10 percent compounded quarterly for 2 years
+Find the compound interest on Rs 25000 at 8 percent compounded monthly for one year,compound_interest,find the compound interest on rs 25000 at 8 percent compounded monthly for one year
+A bank pays 9 percent annual interest compounded half yearly on Rs 100000. Find the amount after 2 years,compound_interest,a bank pays 9 percent annual interest compounded half yearly on rs 100000. find the amount after 2 years
+How much will Rs 75000 grow to at 12 percent compounded quarterly over 2 years,compound_interest,how much will rs 75000 grow to at 12 percent compounded quarterly over 2 years
+Calculate the interest on Rs 50000 at 4 percent compounded monthly for 2 years,compound_interest,calculate the interest on rs 50000 at 4 percent compounded monthly for 2 years
+Find the maturity value of Rs 90000 at 8 percent compounded half yearly for 18 months,compound_interest,find the maturity value of rs 90000 at 8 percent compounded half yearly for 18 months
+What is the final balance on Rs 35000 at 10 percent compounded quarterly for 3 years,compound_interest,what is the final balance on rs 35000 at 10 percent compounded quarterly for 3 years
+Find the monthly repayment for borrowing Rs 400000 at 10 percent annual interest over 4 years,loan_emi,find the monthly repayment for borrowing rs 400000 at 10 percent annual interest over 4 years
+A person borrows Rs 550000 from a bank at 9 percent annual interest for 5 years. Calculate the monthly payment,loan_emi,a person borrows rs 550000 from a bank at 9 percent annual interest for 5 years calculate the monthly payment
+How much must be paid monthly to clear a debt of Rs 250000 over 3 years at 11 percent annual interest,loan_emi,how much must be paid monthly to clear a debt of rs 250000 over 3 years at 11 percent annual interest
+Determine the fixed monthly payment on a loan of Rs 750000 at 8 percent annual interest for 6 years,loan_emi,determine the fixed monthly payment on a loan of rs 750000 at 8 percent annual interest for 6 years
+Calculate the monthly amount needed to settle a loan of Rs 350000 over 48 months at 12 percent interest,loan_emi,calculate the monthly amount needed to settle a loan of rs 350000 over 48 months at 12 percent interest
+A borrower receives Rs 900000 at an annual rate of 10 percent for 7 years. Find the monthly repayment,loan_emi,a borrower receives rs 900000 at an annual rate of 10 percent for 7 years find the monthly repayment
+What amount should be paid every month to repay Rs 480000 in 5 years at 9 percent annual interest,loan_emi,what amount should be paid every month to repay rs 480000 in 5 years at 9 percent annual interest
+Find the regular monthly payment for a bank loan of Rs 625000 at 10 percent interest over 60 months,loan_emi,find the regular monthly payment for a bank loan of rs 625000 at 10 percent interest over 60 months
+A loan of Rs 300000 carries an annual interest rate of 12 percent and must be cleared in 36 months. Find the monthly installment,loan_emi,a loan of rs 300000 carries an annual interest rate of 12 percent and must be cleared in 36 months find the monthly installment
+Calculate the monthly amount payable on Rs 850000 borrowed for 10 years at 9 percent annual interest,loan_emi,calculate the monthly amount payable on rs 850000 borrowed for 10 years at 9 percent annual interest
+How much should a borrower pay each month on a Rs 420000 loan at 11 percent for 4 years,loan_emi,how much should a borrower pay each month on a rs 420000 loan at 11 percent for 4 years
+Find the fixed repayment amount per month for Rs 1000000 borrowed at 8 percent annually over 8 years,loan_emi,find the fixed repayment amount per month for rs 1000000 borrowed at 8 percent annually over 8 years
+A customer borrows Rs 275000 at 10 percent annual interest for 30 months. Calculate the monthly repayment,loan_emi,a customer borrows rs 275000 at 10 percent annual interest for 30 months calculate the monthly repayment
+What is the monthly amount required to finish repaying Rs 680000 in 5 years at 12 percent interest,loan_emi,what is the monthly amount required to finish repaying rs 680000 in 5 years at 12 percent interest
+A bank lends Rs 1200000 at 9 percent annual interest for 15 years. Determine the monthly payment,loan_emi,a bank lends rs 1200000 at 9 percent annual interest for 15 years determine the monthly payment
+Calculate the installment payable every month for a loan of Rs 525000 at 10 percent over 6 years,loan_emi,calculate the installment payable every month for a loan of rs 525000 at 10 percent over 6 years
+How much does a person need to pay monthly to settle Rs 800000 borrowed at 7.5 percent for 10 years,loan_emi,how much does a person need to pay monthly to settle rs 800000 borrowed at 7.5 percent for 10 years
+Find the monthly repayment obligation on a loan of Rs 375000 at 12 percent annual interest for 3 years,loan_emi,find the monthly repayment obligation on a loan of rs 375000 at 12 percent annual interest for 3 years
+A borrower takes Rs 1500000 for 20 years at 8.5 percent annual interest. Calculate the regular monthly payment,loan_emi,a borrower takes rs 1500000 for 20 years at 8.5 percent annual interest calculate the regular monthly payment
+Determine how much must be paid monthly to clear Rs 950000 borrowed at 10 percent over 12 years,loan_emi,determine how much must be paid monthly to clear rs 950000 borrowed at 10 percent over 12 years
+Calculate the monthly EMI for Rs 325000 borrowed at 9 percent annual interest for 4 years,loan_emi,calculate the monthly emi for rs 325000 borrowed at 9 percent annual interest for 4 years
+What is the fixed installment per month on a personal loan of Rs 580000 at 11 percent for 5 years,loan_emi,what is the fixed installment per month on a personal loan of rs 580000 at 11 percent for 5 years
+Find the monthly repayment amount for Rs 725000 at 8 percent annual interest over 7 years,loan_emi,find the monthly repayment amount for rs 725000 at 8 percent annual interest over 7 years
+A person takes a bank loan of Rs 460000 at 10 percent for 48 months. Find the monthly amount payable,loan_emi,a person takes a bank loan of rs 460000 at 10 percent for 48 months find the monthly amount payable
+How much should be deposited each month to repay a loan of Rs 1100000 at 9 percent over 10 years,loan_emi,how much should be deposited each month to repay a loan of rs 1100000 at 9 percent over 10 years
+Calculate the periodic monthly payment on a loan of Rs 240000 at 12 percent annual interest for 2 years,loan_emi,calculate the periodic monthly payment on a loan of rs 240000 at 12 percent annual interest for 2 years
+Find the amount payable every month for borrowing Rs 880000 at 8 percent for 9 years,loan_emi,find the amount payable every month for borrowing rs 880000 at 8 percent for 9 years
+A vehicle loan of Rs 650000 is offered at 10 percent annual interest for 60 months. Calculate the installment,loan_emi,a vehicle loan of rs 650000 is offered at 10 percent annual interest for 60 months calculate the installment
+What regular payment is needed each month to repay Rs 540000 over 5 years at 11 percent interest,loan_emi,what regular payment is needed each month to repay rs 540000 over 5 years at 11 percent interest
+Determine the monthly dues for a loan of Rs 780000 at 9 percent annual interest over 6 years,loan_emi,determine the monthly dues for a loan of rs 780000 at 9 percent annual interest over 6 years
+Find the monthly installment if Rs 200000 is borrowed at 12 percent annual interest for 24 months,loan_emi,find the monthly installment if rs 200000 is borrowed at 12 percent annual interest for 24 months
+A person borrows Rs 1350000 at 8 percent interest for 15 years. Calculate the amount payable each month,loan_emi,a person borrows rs 1350000 at 8 percent interest for 15 years calculate the amount payable each month
+How much must a customer pay monthly to clear a bank loan of Rs 590000 at 10 percent for 5 years,loan_emi,how much must a customer pay monthly to clear a bank loan of rs 590000 at 10 percent for 5 years
+Calculate the monthly repayment on a housing loan of Rs 1800000 at 8.5 percent for 20 years,loan_emi,calculate the monthly repayment on a housing loan of rs 1800000 at 8.5 percent for 20 years
+Find the amount of each monthly installment for Rs 410000 borrowed at 9 percent annual interest over 3 years,loan_emi,find the amount of each monthly installment for rs 410000 borrowed at 9 percent annual interest over 3 years
+A loan of Rs 875000 is taken at 11 percent annual interest for 8 years. What is the monthly payment,loan_emi,a loan of rs 875000 is taken at 11 percent annual interest for 8 years what is the monthly payment
+Determine the monthly payment required for borrowing Rs 320000 at 10 percent over 36 months,loan_emi,determine the monthly payment required for borrowing rs 320000 at 10 percent over 36 months
+What is the monthly repayment for a debt of Rs 1050000 at 9 percent interest for 12 years,loan_emi,what is the monthly repayment for a debt of rs 1050000 at 9 percent interest for 12 years
+A borrower receives Rs 690000 at 8 percent annual interest for 5 years. Find the amount to be paid each month,loan_emi,a borrower receives rs 690000 at 8 percent annual interest for 5 years find the amount to be paid each month
+Calculate the monthly installment on Rs 560000 borrowed at 12 percent for 6 years,loan_emi,calculate the monthly installment on rs 560000 borrowed at 12 percent for 6 years
+How much will be paid every month to repay Rs 1450000 at 9 percent annual interest over 15 years,loan_emi,how much will be paid every month to repay rs 1450000 at 9 percent annual interest over 15 years
+Find the regular monthly dues on a loan of Rs 390000 at 10 percent interest for 4 years,loan_emi,find the regular monthly dues on a loan of rs 390000 at 10 percent interest for 4 years
+A bank provides Rs 820000 at 7 percent annual interest for 10 years. Calculate the monthly repayment,loan_emi,a bank provides rs 820000 at 7 percent annual interest for 10 years calculate the monthly repayment
+What is the amount payable per month for a loan of Rs 475000 at 11 percent for 5 years,loan_emi,what is the amount payable per month for a loan of rs 475000 at 11 percent for 5 years
+Determine the fixed monthly installment for Rs 1600000 borrowed at 8 percent for 18 years,loan_emi,determine the fixed monthly installment for rs 1600000 borrowed at 8 percent for 18 years
+Calculate the monthly payment needed to repay Rs 290000 at 10 percent annual interest in 30 months,loan_emi,calculate the monthly payment needed to repay rs 290000 at 10 percent annual interest in 30 months
+A customer borrows Rs 730000 at 9.5 percent annual interest for 7 years. Find the monthly installment,loan_emi,a customer borrows rs 730000 at 9.5 percent annual interest for 7 years find the monthly installment
+Find the monthly amount due on a loan of Rs 1150000 at 8 percent interest for 12 years,loan_emi,find the monthly amount due on a loan of rs 1150000 at 8 percent interest for 12 years
+How much must be paid at the end of every month to clear Rs 610000 borrowed at 10 percent for 6 years,loan_emi,how much must be paid at the end of every month to clear rs 610000 borrowed at 10 percent for 6 years
+Calculate the monthly repayment for Rs 940000 at 9 percent annual interest over 10 years,loan_emi,calculate the monthly repayment for rs 940000 at 9 percent annual interest over 10 years
+A person takes a loan of Rs 285000 at 12 percent interest for 3 years. Find the monthly payment,loan_emi,a person takes a loan of rs 285000 at 12 percent interest for 3 years find the monthly payment
+What is the installment amount per month for a loan of Rs 1320000 at 8.5 percent over 15 years,loan_emi,what is the installment amount per month for a loan of rs 1320000 at 8.5 percent over 15 years
+Determine the amount payable monthly on Rs 505000 borrowed at 11 percent annual interest for 5 years,loan_emi,determine the amount payable monthly on rs 505000 borrowed at 11 percent annual interest for 5 years
+Find the fixed monthly repayment for a loan of Rs 760000 at 9 percent for 8 years,loan_emi,find the fixed monthly repayment for a loan of rs 760000 at 9 percent for 8 years
+A borrower takes Rs 215000 at 10 percent annual interest for 2 years. Calculate the monthly dues,loan_emi,a borrower takes rs 215000 at 10 percent annual interest for 2 years calculate the monthly dues
+Calculate the monthly amount required to repay Rs 980000 at 8 percent interest over 11 years,loan_emi,calculate the monthly amount required to repay rs 980000 at 8 percent interest over 11 years
+How much should be paid each month for a loan of Rs 440000 at 12 percent annual interest for 4 years,loan_emi,how much should be paid each month for a loan of rs 440000 at 12 percent annual interest for 4 years
+Find the monthly payment for a bank loan of Rs 1250000 at 9 percent over 14 years,loan_emi,find the monthly payment for a bank loan of rs 1250000 at 9 percent over 14 years
+A person borrows Rs 365000 at 10 percent annual interest for 42 months. Determine the monthly installment,loan_emi,a person borrows rs 365000 at 10 percent annual interest for 42 months determine the monthly installment
+A borrower takes Rs 640000 from a bank and must make equal monthly payments for 6 years at 10 percent annual interest. Find the monthly payment,loan_emi,a borrower takes rs 640000 from a bank and must make equal monthly payments for 6 years at 10 percent annual interest find the monthly payment
+An investment of Rs 50000 grows at 8 percent compound interest annually. Find its value after 3 years,compound_interest,an investment of rs 50000 grows at 8 percent compound interest annually find its value after 3 years
+Calculate compound interest earned on Rs 90000 at 8 percent annually for 3 years,compound_interest,calculate compound interest earned on rs 90000 at 8 percent annually for 3 years
+Find the compound interest on a deposit of Rs 65000 at 9 percent for 2 years,compound_interest,find the compound interest on a deposit of rs 65000 at 9 percent for 2 years
+A bank provides 10 percent compound interest on Rs 120000. Calculate the interest after 3 years,compound_interest,a bank provides 10 percent compound interest on rs 120000. calculate the interest after 3 years
+How much compound interest will Rs 85000 earn at 6 percent annually over 5 years,compound_interest,how much compound interest will rs 85000 earn at 6 percent annually over 5 years
+An investment of Rs 45000 earns 12 percent compound interest annually. Find the interest after 2 years,compound_interest,an investment of rs 45000 earns 12 percent compound interest annually find the interest after 2 years
+Calculate the interest earned on Rs 100000 at 5 percent compound interest for 4 years,compound_interest,calculate the interest earned on rs 100000 at 5 percent compound interest for 4 years
+A savings account provides 8 percent compound interest on Rs 55000. Find the interest after 3 years,compound_interest,a savings account provides 8 percent compound interest on rs 55000. find the interest after 3 years
+Find the interest generated by Rs 70000 at 11 percent compound interest annually for 2 years,compound_interest,find the interest generated by rs 70000 at 11 percent compound interest annually for 2 years
+What is the compound interest on Rs 95000 invested at 7.5 percent annually for 3 years,compound_interest,what is the compound interest on rs 95000 invested at 7.5 percent annually for 3 years
+Calculate the simple interest earned on Rs 45000 at 6 percent per annum for 5 years,simple_interest,calculate the simple interest earned on rs 45000 at 6 percent per annum for 5 years
+A person borrows Rs 80000 and pays simple interest of Rs 16000 over 4 years. Find the annual rate,simple_interest,a person borrows rs 80000 and pays simple interest of rs 16000 over 4 years find the annual rate
+A bank loan of Rs 50000 generates Rs 12000 simple interest in 3 years. Calculate the interest rate,simple_interest,a bank loan of rs 50000 generates rs 12000 simple interest in 3 years calculate the interest rate
+A borrower pays Rs 15000 interest on a loan of Rs 75000 over 5 years. Find the rate of simple interest,simple_interest,a borrower pays rs 15000 interest on a loan of rs 75000 over 5 years find the rate of simple interest
+Find the annual simple interest rate if Rs 100000 earns Rs 24000 interest in 4 years,simple_interest,find the annual simple interest rate if rs 100000 earns rs 24000 interest in 4 years
+A loan of Rs 90000 produces Rs 27000 simple interest in 3 years. Calculate the annual rate,simple_interest,a loan of rs 90000 produces rs 27000 simple interest in 3 years calculate the annual rate
+A person receives Rs 14000 as simple interest on Rs 70000 over 4 years. Find the rate,simple_interest,a person receives rs 14000 as simple interest on rs 70000 over 4 years find the rate
+A borrower pays Rs 20000 simple interest on Rs 80000 in 5 years. Calculate the annual interest rate,simple_interest,a borrower pays rs 20000 simple interest on rs 80000 in 5 years calculate the annual interest rate
+Calculate the simple interest rate when Rs 45000 earns Rs 9000 interest in 2 years,simple_interest,calculate the simple interest rate when rs 45000 earns rs 9000 interest in 2 years
+A principal of Rs 120000 generates Rs 36000 simple interest over 5 years. Find the annual rate,simple_interest,a principal of rs 120000 generates rs 36000 simple interest over 5 years find the annual rate
